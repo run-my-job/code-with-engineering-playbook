@@ -1,12 +1,9 @@
----
-name: Build and deploy mkdocs to https://microsoft.github.io/code-with-engineering-playbook
-on:
-  push:
-    branches:
-      - main
+name: Build and deploy mkdocs to 
+  https://microsoft.github.io/code-with-engineering-playbook
+on: push
 jobs:
   deploy:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     permissions:
       actions: write
       contents: write

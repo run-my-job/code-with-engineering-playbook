@@ -1,14 +1,8 @@
----
 # MegaLinter GitHub Action configuration file
 # More info at https://megalinter.io
 name: MegaLinter
 
-on:
-  # Trigger mega-linter at every push. Action will also be visible from pull requests to main
-  push: # Comment this line to trigger action only on pull-requests (not recommended if you don't pay for GH Actions)
-    branches: [main]
-  pull_request:
-    branches: [main]
+on: push
 
 env: # Comment env block if you do not want to apply fixes
   # Apply linter fixes configuration
@@ -23,7 +17,7 @@ concurrency:
 jobs:
   build:
     name: MegaLinter
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     permissions:
       issues: write
       pull-requests: write
